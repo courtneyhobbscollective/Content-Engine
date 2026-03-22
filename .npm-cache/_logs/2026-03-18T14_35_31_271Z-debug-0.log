@@ -1,0 +1,767 @@
+0 verbose cli /opt/homebrew/Cellar/node/25.6.1/bin/node /opt/homebrew/bin/npm
+1 info using npm@11.9.0
+2 info using node@v25.6.1
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/courtney/collective-content-engine/.npmrc
+5 silly config load:file:/Users/courtney/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/courtney/collective-content-engine/.npm-cache/_logs/2026-03-18T14_35_31_271Z-
+10 verbose logfile /Users/courtney/collective-content-engine/.npm-cache/_logs/2026-03-18T14_35_31_271Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest zod@^3.25.76
+15 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/zod 5012ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/zod set size:undefined disposed:false
+18 silly fetch manifest autoprefixer@^10
+19 silly packumentCache full:https://registry.npmjs.org/autoprefixer cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/autoprefixer 1586ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/autoprefixer set size:undefined disposed:false
+22 silly fetch manifest postcss@^8
+23 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/postcss 1328ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/postcss set size:undefined disposed:false
+26 silly placeDep ROOT autoprefixer@10.4.27 OK for: collective-content-engine@0.1.0 want: ^10
+27 silly placeDep ROOT zod@3.25.76 OK for: collective-content-engine@0.1.0 want: ^3.25.76
+28 silly fetch manifest browserslist@^4.28.1
+29 silly packumentCache full:https://registry.npmjs.org/browserslist cache-miss
+30 silly fetch manifest fraction.js@^5.3.4
+31 silly packumentCache full:https://registry.npmjs.org/fraction.js cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/browserslist 1114ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/browserslist set size:undefined disposed:false
+34 http fetch GET 200 https://registry.npmjs.org/fraction.js 10356ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/fraction.js set size:undefined disposed:false
+36 silly placeDep ROOT browserslist@4.28.1 OK for: autoprefixer@10.4.27 want: ^4.28.1
+37 silly placeDep ROOT fraction.js@5.3.4 OK for: autoprefixer@10.4.27 want: ^5.3.4
+38 silly fetch manifest baseline-browser-mapping@^2.9.0
+39 silly packumentCache full:https://registry.npmjs.org/baseline-browser-mapping cache-miss
+40 silly fetch manifest electron-to-chromium@^1.5.263
+41 silly packumentCache full:https://registry.npmjs.org/electron-to-chromium cache-miss
+42 silly fetch manifest node-releases@^2.0.27
+43 silly packumentCache full:https://registry.npmjs.org/node-releases cache-miss
+44 silly fetch manifest update-browserslist-db@^1.2.0
+45 silly packumentCache full:https://registry.npmjs.org/update-browserslist-db cache-miss
+46 http fetch GET 200 https://registry.npmjs.org/baseline-browser-mapping 1284ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/baseline-browser-mapping set size:undefined disposed:false
+48 http fetch GET 200 https://registry.npmjs.org/node-releases 4290ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/node-releases set size:undefined disposed:false
+50 http fetch GET 200 https://registry.npmjs.org/electron-to-chromium 4696ms (cache miss)
+51 silly packumentCache full:https://registry.npmjs.org/electron-to-chromium set size:undefined disposed:false
+52 http fetch GET 200 https://registry.npmjs.org/update-browserslist-db 7845ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/update-browserslist-db set size:undefined disposed:false
+54 silly fetch manifest browserslist@>= 4.21.0
+55 silly packumentCache full:https://registry.npmjs.org/browserslist cache-miss
+56 http cache https://registry.npmjs.org/browserslist 6ms (cache hit)
+57 silly packumentCache full:https://registry.npmjs.org/browserslist set size:502989 disposed:false
+58 silly placeDep ROOT baseline-browser-mapping@2.10.8 OK for: browserslist@4.28.1 want: ^2.9.0
+59 silly placeDep ROOT electron-to-chromium@1.5.321 OK for: browserslist@4.28.1 want: ^1.5.263
+60 silly placeDep ROOT node-releases@2.0.36 OK for: browserslist@4.28.1 want: ^2.0.27
+61 silly placeDep ROOT update-browserslist-db@1.2.3 OK for: browserslist@4.28.1 want: ^1.2.0
+62 silly fetch manifest escalade@^3.2.0
+63 silly packumentCache full:https://registry.npmjs.org/escalade cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/escalade 1001ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/escalade set size:undefined disposed:false
+66 silly placeDep ROOT escalade@3.2.0 OK for: update-browserslist-db@1.2.3 want: ^3.2.0
+67 silly reify moves {}
+68 silly audit bulk request {
+68 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+68 silly audit   '@emnapi/core': [ '1.8.1' ],
+68 silly audit   '@emnapi/runtime': [ '1.8.1' ],
+68 silly audit   '@emnapi/wasi-threads': [ '1.1.0' ],
+68 silly audit   '@eslint-community/eslint-utils': [ '4.9.1' ],
+68 silly audit   '@eslint-community/regexpp': [ '4.12.2' ],
+68 silly audit   '@eslint/eslintrc': [ '2.1.4' ],
+68 silly audit   '@eslint/js': [ '8.57.1' ],
+68 silly audit   '@humanwhocodes/config-array': [ '0.13.0' ],
+68 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+68 silly audit   '@humanwhocodes/object-schema': [ '2.0.3' ],
+68 silly audit   '@isaacs/cliui': [ '8.0.2' ],
+68 silly audit   'ansi-regex': [ '6.2.2', '5.0.1' ],
+68 silly audit   'strip-ansi': [ '7.1.2', '6.0.1' ],
+68 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+68 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+68 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+68 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+68 silly audit   '@napi-rs/wasm-runtime': [ '0.2.12' ],
+68 silly audit   '@next/env': [ '14.2.18' ],
+68 silly audit   '@next/eslint-plugin-next': [ '14.2.18' ],
+68 silly audit   '@next/swc-darwin-arm64': [ '14.2.18' ],
+68 silly audit   '@next/swc-darwin-x64': [ '14.2.18' ],
+68 silly audit   '@next/swc-linux-arm64-gnu': [ '14.2.18' ],
+68 silly audit   '@next/swc-linux-arm64-musl': [ '14.2.18' ],
+68 silly audit   '@next/swc-linux-x64-gnu': [ '14.2.18' ],
+68 silly audit   '@next/swc-linux-x64-musl': [ '14.2.18' ],
+68 silly audit   '@next/swc-win32-arm64-msvc': [ '14.2.18' ],
+68 silly audit   '@next/swc-win32-ia32-msvc': [ '14.2.18' ],
+68 silly audit   '@next/swc-win32-x64-msvc': [ '14.2.18' ],
+68 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+68 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+68 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+68 silly audit   '@nolyfill/is-core-module': [ '1.0.39' ],
+68 silly audit   '@pkgjs/parseargs': [ '0.11.0' ],
+68 silly audit   '@react-email/render': [ '1.1.2' ],
+68 silly audit   '@rtsao/scc': [ '1.1.0' ],
+68 silly audit   '@rushstack/eslint-patch': [ '1.16.1' ],
+68 silly audit   '@selderee/plugin-htmlparser2': [ '0.11.0' ],
+68 silly audit   '@supabase/auth-js': [ '2.97.0' ],
+68 silly audit   '@supabase/functions-js': [ '2.97.0' ],
+68 silly audit   '@supabase/postgrest-js': [ '2.97.0' ],
+68 silly audit   '@supabase/realtime-js': [ '2.97.0' ],
+68 silly audit   '@supabase/ssr': [ '0.5.2' ],
+68 silly audit   '@supabase/storage-js': [ '2.97.0' ],
+68 silly audit   '@supabase/supabase-js': [ '2.97.0' ],
+68 silly audit   '@swc/counter': [ '0.1.3' ],
+68 silly audit   '@swc/helpers': [ '0.5.5' ],
+68 silly audit   '@tybys/wasm-util': [ '0.10.1' ],
+68 silly audit   '@types/cookie': [ '0.6.0' ],
+68 silly audit   '@types/json5': [ '0.0.29' ],
+68 silly audit   '@types/node': [ '20.19.33', '18.19.130' ],
+68 silly audit   '@types/node-fetch': [ '2.6.13' ],
+68 silly audit   '@types/phoenix': [ '1.6.7' ],
+68 silly audit   '@types/prop-types': [ '15.7.15' ],
+68 silly audit   '@types/react': [ '18.3.28' ],
+68 silly audit   '@types/react-dom': [ '18.3.7' ],
+68 silly audit   '@types/ws': [ '8.18.1' ],
+68 silly audit   '@typescript-eslint/eslint-plugin': [ '8.56.0' ],
+68 silly audit   ignore: [ '7.0.5', '5.3.2' ],
+68 silly audit   '@typescript-eslint/parser': [ '8.56.0' ],
+68 silly audit   '@typescript-eslint/project-service': [ '8.56.0' ],
+68 silly audit   '@typescript-eslint/scope-manager': [ '8.56.0' ],
+68 silly audit   '@typescript-eslint/tsconfig-utils': [ '8.56.0' ],
+68 silly audit   '@typescript-eslint/type-utils': [ '8.56.0' ],
+68 silly audit   '@typescript-eslint/types': [ '8.56.0' ],
+68 silly audit   '@typescript-eslint/typescript-estree': [ '8.56.0' ],
+68 silly audit   'balanced-match': [ '4.0.4', '1.0.2' ],
+68 silly audit   'brace-expansion': [ '5.0.3', '1.1.12' ],
+68 silly audit   minimatch: [ '9.0.6', '3.1.3' ],
+68 silly audit   '@typescript-eslint/utils': [ '8.56.0' ],
+68 silly audit   '@typescript-eslint/visitor-keys': [ '8.56.0' ],
+68 silly audit   'eslint-visitor-keys': [ '5.0.1', '3.4.3' ],
+68 silly audit   '@ungap/structured-clone': [ '1.3.0' ],
+68 silly audit   '@unrs/resolver-binding-android-arm-eabi': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-android-arm64': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-darwin-arm64': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-darwin-x64': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-freebsd-x64': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-arm-gnueabihf': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-arm-musleabihf': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-arm64-gnu': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-arm64-musl': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-ppc64-gnu': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-riscv64-gnu': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-riscv64-musl': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-s390x-gnu': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-x64-gnu': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-linux-x64-musl': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-wasm32-wasi': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-win32-arm64-msvc': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-win32-ia32-msvc': [ '1.11.1' ],
+68 silly audit   '@unrs/resolver-binding-win32-x64-msvc': [ '1.11.1' ],
+68 silly audit   'abort-controller': [ '3.0.0' ],
+68 silly audit   acorn: [ '8.16.0' ],
+68 silly audit   'acorn-jsx': [ '5.3.2' ],
+68 silly audit   agentkeepalive: [ '4.6.0' ],
+68 silly audit   ajv: [ '6.14.0' ],
+68 silly audit   'ansi-styles': [ '4.3.0', '6.2.3' ],
+68 silly audit   'any-promise': [ '1.3.0' ],
+68 silly audit   anymatch: [ '3.1.3' ],
+68 silly audit   arg: [ '5.0.2' ],
+68 silly audit   argparse: [ '2.0.1' ],
+68 silly audit   'aria-query': [ '5.3.2' ],
+68 silly audit   'array-buffer-byte-length': [ '1.0.2' ],
+68 silly audit   'array-includes': [ '3.1.9' ],
+68 silly audit   'array.prototype.findlast': [ '1.2.5' ],
+68 silly audit   'array.prototype.findlastindex': [ '1.2.6' ],
+68 silly audit   'array.prototype.flat': [ '1.3.3' ],
+68 silly audit   'array.prototype.flatmap': [ '1.3.3' ],
+68 silly audit   'array.prototype.tosorted': [ '1.1.4' ],
+68 silly audit   'arraybuffer.prototype.slice': [ '1.0.4' ],
+68 silly audit   'ast-types-flow': [ '0.0.8' ],
+68 silly audit   'async-function': [ '1.0.0' ],
+68 silly audit   asynckit: [ '0.4.0' ],
+68 silly audit   'available-typed-arrays': [ '1.0.7' ],
+68 silly audit   'axe-core': [ '4.11.1' ],
+68 silly audit   'axobject-query': [ '4.1.0' ],
+68 silly audit   'binary-extensions': [ '2.3.0' ],
+68 silly audit   braces: [ '3.0.3' ],
+68 silly audit   busboy: [ '1.6.0' ],
+68 silly audit   'call-bind': [ '1.0.8' ],
+68 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+68 silly audit   'call-bound': [ '1.0.4' ],
+68 silly audit   callsites: [ '3.1.0' ],
+68 silly audit   'camelcase-css': [ '2.0.1' ],
+68 silly audit   'caniuse-lite': [ '1.0.30001774' ],
+68 silly audit   chalk: [ '4.1.2' ],
+68 silly audit   chokidar: [ '3.6.0' ],
+68 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+68 silly audit   'client-only': [ '0.0.1' ],
+68 silly audit   'color-convert': [ '2.0.1' ],
+68 silly audit   'color-name': [ '1.1.4' ],
+68 silly audit   'combined-stream': [ '1.0.8' ],
+68 silly audit   commander: [ '4.1.1' ],
+68 silly audit   'concat-map': [ '0.0.1' ],
+68 silly audit   cookie: [ '0.7.2' ],
+68 silly audit   'cross-spawn': [ '7.0.6' ],
+68 silly audit   cssesc: [ '3.0.0' ],
+68 silly audit   csstype: [ '3.2.3' ],
+68 silly audit   'damerau-levenshtein': [ '1.0.8' ],
+68 silly audit   'data-view-buffer': [ '1.0.2' ],
+68 silly audit   'data-view-byte-length': [ '1.0.2' ],
+68 silly audit   'data-view-byte-offset': [ '1.0.1' ],
+68 silly audit   debug: [ '4.4.3', '3.2.7' ],
+68 silly audit   'deep-is': [ '0.1.4' ],
+68 silly audit   deepmerge: [ '4.3.1' ],
+68 silly audit   'define-data-property': [ '1.1.4' ],
+68 silly audit   'define-properties': [ '1.2.1' ],
+68 silly audit   'delayed-stream': [ '1.0.0' ],
+68 silly audit   didyoumean: [ '1.2.2' ],
+68 silly audit   dlv: [ '1.1.3' ],
+68 silly audit   doctrine: [ '3.0.0', '2.1.0' ],
+68 silly audit   'dom-serializer': [ '2.0.0' ],
+68 silly audit   domelementtype: [ '2.3.0' ],
+68 silly audit   domhandler: [ '5.0.3' ],
+68 silly audit   domutils: [ '3.2.2' ],
+68 silly audit   'dunder-proto': [ '1.0.1' ],
+68 silly audit   eastasianwidth: [ '0.2.0' ],
+68 silly audit   'emoji-regex': [ '9.2.2', '8.0.0' ],
+68 silly audit   entities: [ '4.5.0' ],
+68 silly audit   'es-abstract': [ '1.24.1' ],
+68 silly audit   'es-define-property': [ '1.0.1' ],
+68 silly audit   'es-errors': [ '1.3.0' ],
+68 silly audit   'es-iterator-helpers': [ '1.2.2' ],
+68 silly audit   'es-object-atoms': [ '1.1.1' ],
+68 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+68 silly audit   'es-shim-unscopables': [ '1.1.0' ],
+68 silly audit   'es-to-primitive': [ '1.3.0' ],
+68 silly audit   'escape-string-regexp': [ '4.0.0' ],
+68 silly audit   eslint: [ '8.57.1' ],
+68 silly audit   'eslint-config-next': [ '14.2.18' ],
+68 silly audit   'eslint-import-resolver-node': [ '0.3.9' ],
+68 silly audit   'eslint-import-resolver-typescript': [ '3.10.1' ],
+68 silly audit   'eslint-module-utils': [ '2.12.1' ],
+68 silly audit   'eslint-plugin-import': [ '2.32.0' ],
+68 silly audit   semver: [ '6.3.1', '7.7.4' ],
+68 silly audit   'eslint-plugin-jsx-a11y': [ '6.10.2' ],
+68 silly audit   'eslint-plugin-react': [ '7.37.5' ],
+68 silly audit   'eslint-plugin-react-hooks': [ '5.0.0-canary-7118f5dd7-20230705' ],
+68 silly audit   resolve: [ '2.0.0-next.6', '1.22.11' ],
+68 silly audit   'eslint-scope': [ '7.2.2' ],
+68 silly audit   espree: [ '9.6.1' ],
+68 silly audit   esquery: [ '1.7.0' ],
+68 silly audit   esrecurse: [ '4.3.0' ],
+68 silly audit   estraverse: [ '5.3.0' ],
+68 silly audit   esutils: [ '2.0.3' ],
+68 silly audit   'event-target-shim': [ '5.0.1' ],
+68 silly audit   'fast-deep-equal': [ '3.1.3', '2.0.1' ],
+68 silly audit   'fast-glob': [ '3.3.3' ],
+68 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+68 silly audit   'fast-levenshtein': [ '2.0.6' ],
+68 silly audit   fastq: [ '1.20.1' ],
+68 silly audit   'file-entry-cache': [ '6.0.1' ],
+68 silly audit   'fill-range': [ '7.1.1' ],
+68 silly audit   'find-up': [ '5.0.0' ],
+68 silly audit   'flat-cache': [ '3.2.0' ],
+68 silly audit   flatted: [ '3.3.3' ],
+68 silly audit   'for-each': [ '0.3.5' ],
+68 silly audit   'foreground-child': [ '3.3.1' ],
+68 silly audit   'form-data': [ '4.0.5' ],
+68 silly audit   'form-data-encoder': [ '1.7.2' ],
+68 silly audit   'formdata-node': [ '4.4.1' ],
+68 silly audit   'fs.realpath': [ '1.0.0' ],
+68 silly audit   fsevents: [ '2.3.3' ],
+68 silly audit   'function-bind': [ '1.1.2' ],
+68 silly audit   'function.prototype.name': [ '1.1.8' ],
+68 silly audit   'functions-have-names': [ '1.2.3' ],
+68 silly audit   'generator-function': [ '2.0.1' ],
+68 silly audit   'get-intrinsic': [ '1.3.0' ],
+68 silly audit   'get-proto': [ '1.0.1' ],
+68 silly audit   'get-symbol-description': [ '1.1.0' ],
+68 silly audit   'get-tsconfig': [ '4.13.6' ],
+68 silly audit   glob: [ '10.3.10', '7.2.3' ],
+68 silly audit   globals: [ '13.24.0' ],
+68 silly audit   globalthis: [ '1.0.4' ],
+68 silly audit   gopd: [ '1.2.0' ],
+68 silly audit   'graceful-fs': [ '4.2.11' ],
+68 silly audit   graphemer: [ '1.4.0' ],
+68 silly audit   'has-bigints': [ '1.1.0' ],
+68 silly audit   'has-flag': [ '4.0.0' ],
+68 silly audit   'has-property-descriptors': [ '1.0.2' ],
+68 silly audit   'has-proto': [ '1.2.0' ],
+68 silly audit   'has-symbols': [ '1.1.0' ],
+68 silly audit   'has-tostringtag': [ '1.0.2' ],
+68 silly audit   hasown: [ '2.0.2' ],
+68 silly audit   'html-to-text': [ '9.0.5' ],
+68 silly audit   htmlparser2: [ '8.0.2' ],
+68 silly audit   'humanize-ms': [ '1.2.1' ],
+68 silly audit   'iceberg-js': [ '0.8.1' ],
+68 silly audit   'import-fresh': [ '3.3.1' ],
+68 silly audit   imurmurhash: [ '0.1.4' ],
+68 silly audit   inflight: [ '1.0.6' ],
+68 silly audit   inherits: [ '2.0.4' ],
+68 silly audit   'internal-slot': [ '1.1.0' ],
+68 silly audit   'is-array-buffer': [ '3.0.5' ],
+68 silly audit   'is-async-function': [ '2.1.1' ],
+68 silly audit   'is-bigint': [ '1.1.0' ],
+68 silly audit   'is-binary-path': [ '2.1.0' ],
+68 silly audit   'is-boolean-object': [ '1.2.2' ],
+68 silly audit   'is-bun-module': [ '2.0.0' ],
+68 silly audit   'is-callable': [ '1.2.7' ],
+68 silly audit   'is-core-module': [ '2.16.1' ],
+68 silly audit   'is-data-view': [ '1.0.2' ],
+68 silly audit   'is-date-object': [ '1.1.0' ],
+68 silly audit   'is-extglob': [ '2.1.1' ],
+68 silly audit   'is-finalizationregistry': [ '1.1.1' ],
+68 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+68 silly audit   'is-generator-function': [ '1.1.2' ],
+68 silly audit   'is-glob': [ '4.0.3' ],
+68 silly audit   'is-map': [ '2.0.3' ],
+68 silly audit   'is-negative-zero': [ '2.0.3' ],
+68 silly audit   'is-number': [ '7.0.0' ],
+68 silly audit   'is-number-object': [ '1.1.1' ],
+68 silly audit   'is-path-inside': [ '3.0.3' ],
+68 silly audit   'is-regex': [ '1.2.1' ],
+68 silly audit   'is-set': [ '2.0.3' ],
+68 silly audit   'is-shared-array-buffer': [ '1.0.4' ],
+68 silly audit   'is-string': [ '1.1.1' ],
+68 silly audit   'is-symbol': [ '1.1.1' ],
+68 silly audit   'is-typed-array': [ '1.1.15' ],
+68 silly audit   'is-weakmap': [ '2.0.2' ],
+68 silly audit   'is-weakref': [ '1.1.1' ],
+68 silly audit   'is-weakset': [ '2.0.4' ],
+68 silly audit   isarray: [ '2.0.5' ],
+68 silly audit   isexe: [ '2.0.0' ],
+68 silly audit   'iterator.prototype': [ '1.1.5' ],
+68 silly audit   jackspeak: [ '2.3.6' ],
+68 silly audit   jiti: [ '1.21.7' ],
+68 silly audit   'js-tokens': [ '4.0.0' ],
+68 silly audit   'js-yaml': [ '4.1.1' ],
+68 silly audit   'json-buffer': [ '3.0.1' ],
+68 silly audit   'json-schema-traverse': [ '0.4.1' ],
+68 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+68 silly audit   json5: [ '1.0.2' ],
+68 silly audit   'jsx-ast-utils': [ '3.3.5' ],
+68 silly audit   keyv: [ '4.5.4' ],
+68 silly audit   'language-subtag-registry': [ '0.3.23' ],
+68 silly audit   'language-tags': [ '1.0.9' ],
+68 silly audit   leac: [ '0.6.0' ],
+68 silly audit   levn: [ '0.4.1' ],
+68 silly audit   lilconfig: [ '3.1.3' ],
+68 silly audit   'lines-and-columns': [ '1.2.4' ],
+68 silly audit   'locate-path': [ '6.0.0' ],
+68 silly audit   'lodash.merge': [ '4.6.2' ],
+68 silly audit   'loose-envify': [ '1.4.0' ],
+68 silly audit   'lru-cache': [ '10.4.3' ],
+68 silly audit   'math-intrinsics': [ '1.1.0' ],
+68 silly audit   merge2: [ '1.4.1' ],
+68 silly audit   micromatch: [ '4.0.8' ],
+68 silly audit   'mime-db': [ '1.52.0' ],
+68 silly audit   'mime-types': [ '2.1.35' ],
+68 silly audit   minimist: [ '1.2.8' ],
+68 silly audit   minipass: [ '7.1.3' ],
+68 silly audit   ms: [ '2.1.3' ],
+68 silly audit   mz: [ '2.7.0' ],
+68 silly audit   nanoid: [ '3.3.11' ],
+68 silly audit   'napi-postinstall': [ '0.3.4' ],
+68 silly audit   'natural-compare': [ '1.4.0' ],
+68 silly audit   next: [ '14.2.18' ],
+68 silly audit   postcss: [ '8.4.31', '8.5.6' ],
+68 silly audit   'node-domexception': [ '1.0.0' ],
+68 silly audit   'node-exports-info': [ '1.6.0' ],
+68 silly audit   'node-fetch': [ '2.7.0' ],
+68 silly audit   'normalize-path': [ '3.0.0' ],
+68 silly audit   'object-assign': [ '4.1.1' ],
+68 silly audit   'object-hash': [ '3.0.0' ],
+68 silly audit   'object-inspect': [ '1.13.4' ],
+68 silly audit   'object-keys': [ '1.1.1' ],
+68 silly audit   'object.assign': [ '4.1.7' ],
+68 silly audit   'object.entries': [ '1.1.9' ],
+68 silly audit   'object.fromentries': [ '2.0.8' ],
+68 silly audit   'object.groupby': [ '1.0.3' ],
+68 silly audit   'object.values': [ '1.2.1' ],
+68 silly audit   once: [ '1.4.0' ],
+68 silly audit   openai: [ '4.104.0' ],
+68 silly audit   'undici-types': [ '5.26.5', '6.21.0' ],
+68 silly audit   optionator: [ '0.9.4' ],
+68 silly audit   'own-keys': [ '1.0.1' ],
+68 silly audit   'p-limit': [ '3.1.0' ],
+68 silly audit   'p-locate': [ '5.0.0' ],
+68 silly audit   'parent-module': [ '1.0.1' ],
+68 silly audit   parseley: [ '0.12.1' ],
+68 silly audit   'path-exists': [ '4.0.0' ],
+68 silly audit   'path-is-absolute': [ '1.0.1' ],
+68 silly audit   'path-key': [ '3.1.1' ],
+68 silly audit   'path-parse': [ '1.0.7' ],
+68 silly audit   'path-scurry': [ '1.11.1' ],
+68 silly audit   peberminta: [ '0.9.0' ],
+68 silly audit   picocolors: [ '1.1.1' ],
+68 silly audit   picomatch: [ '2.3.1', '4.0.3' ],
+68 silly audit   pify: [ '2.3.0' ],
+68 silly audit   pirates: [ '4.0.7' ],
+68 silly audit   'possible-typed-array-names': [ '1.1.0' ],
+68 silly audit   'postcss-import': [ '15.1.0' ],
+68 silly audit   'postcss-js': [ '4.1.0' ],
+68 silly audit   'postcss-load-config': [ '6.0.1' ],
+68 silly audit   'postcss-nested': [ '6.2.0' ],
+68 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+68 silly audit   'postcss-value-parser': [ '4.2.0' ],
+68 silly audit   'prelude-ls': [ '1.2.1' ],
+68 silly audit   prettier: [ '3.8.1' ],
+68 silly audit   'prop-types': [ '15.8.1' ],
+68 silly audit   punycode: [ '2.3.1' ],
+68 silly audit   'queue-microtask': [ '1.2.3' ],
+68 silly audit   react: [ '18.3.1' ],
+68 silly audit   'react-dom': [ '18.3.1' ],
+68 silly audit   'react-is': [ '16.13.1' ],
+68 silly audit   'react-promise-suspense': [ '0.3.4' ],
+68 silly audit   'read-cache': [ '1.0.0' ],
+68 silly audit   readdirp: [ '3.6.0' ],
+68 silly audit   'reflect.getprototypeof': [ '1.0.10' ],
+68 silly audit   'regexp.prototype.flags': [ '1.5.4' ],
+68 silly audit   resend: [ '4.8.0' ],
+68 silly audit   'resolve-from': [ '4.0.0' ],
+68 silly audit   'resolve-pkg-maps': [ '1.0.0' ],
+68 silly audit   reusify: [ '1.1.0' ],
+68 silly audit   rimraf: [ '3.0.2' ],
+68 silly audit   'run-parallel': [ '1.2.0' ],
+68 silly audit   'safe-array-concat': [ '1.1.3' ],
+68 silly audit   'safe-push-apply': [ '1.0.0' ],
+68 silly audit   'safe-regex-test': [ '1.1.0' ],
+68 silly audit   scheduler: [ '0.23.2' ],
+68 silly audit   selderee: [ '0.11.0' ],
+68 silly audit   'set-function-length': [ '1.2.2' ],
+68 silly audit   'set-function-name': [ '2.0.2' ],
+68 silly audit   'set-proto': [ '1.0.0' ],
+68 silly audit   'shebang-command': [ '2.0.0' ],
+68 silly audit   'shebang-regex': [ '3.0.0' ],
+68 silly audit   'side-channel': [ '1.1.0' ],
+68 silly audit   'side-channel-list': [ '1.0.0' ],
+68 silly audit   'side-channel-map': [ '1.0.1' ],
+68 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+68 silly audit   'signal-exit': [ '4.1.0' ],
+68 silly audit   'source-map-js': [ '1.2.1' ],
+68 silly audit   'stable-hash': [ '0.0.5' ],
+68 silly audit   'stop-iteration-iterator': [ '1.1.0' ],
+68 silly audit   streamsearch: [ '1.1.0' ],
+68 silly audit   'string-width': [ '5.1.2', '4.2.3' ],
+68 silly audit   'string.prototype.includes': [ '2.0.1' ],
+68 silly audit   'string.prototype.matchall': [ '4.0.12' ],
+68 silly audit   'string.prototype.repeat': [ '1.0.0' ],
+68 silly audit   'string.prototype.trim': [ '1.2.10' ],
+68 silly audit   'string.prototype.trimend': [ '1.0.9' ],
+68 silly audit   'string.prototype.trimstart': [ '1.0.8' ],
+68 silly audit   'strip-bom': [ '3.0.0' ],
+68 silly audit   'strip-json-comments': [ '3.1.1' ],
+68 silly audit   'styled-jsx': [ '5.1.1' ],
+68 silly audit   sucrase: [ '3.35.1' ],
+68 silly audit   'supports-color': [ '7.2.0' ],
+68 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+68 silly audit   tailwindcss: [ '3.4.19' ],
+68 silly audit   'text-table': [ '0.2.0' ],
+68 silly audit   thenify: [ '3.3.1' ],
+68 silly audit   'thenify-all': [ '1.6.0' ],
+68 silly audit   tinyglobby: [ '0.2.15' ],
+68 silly audit   fdir: [ '6.5.0' ],
+68 silly audit   'to-regex-range': [ '5.0.1' ],
+68 silly audit   tr46: [ '0.0.3' ],
+68 silly audit   'ts-api-utils': [ '2.4.0' ],
+68 silly audit   'ts-interface-checker': [ '0.1.13' ],
+68 silly audit   'tsconfig-paths': [ '3.15.0' ],
+68 silly audit   tslib: [ '2.8.1' ],
+68 silly audit   'type-check': [ '0.4.0' ],
+68 silly audit   'type-fest': [ '0.20.2' ],
+68 silly audit   'typed-array-buffer': [ '1.0.3' ],
+68 silly audit   'typed-array-byte-length': [ '1.0.3' ],
+68 silly audit   'typed-array-byte-offset': [ '1.0.4' ],
+68 silly audit   'typed-array-length': [ '1.0.7' ],
+68 silly audit   typescript: [ '5.9.3' ],
+68 silly audit   'unbox-primitive': [ '1.1.0' ],
+68 silly audit   'unrs-resolver': [ '1.11.1' ],
+68 silly audit   'uri-js': [ '4.4.1' ],
+68 silly audit   'util-deprecate': [ '1.0.2' ],
+68 silly audit   'web-streams-polyfill': [ '4.0.0-beta.3' ],
+68 silly audit   'webidl-conversions': [ '3.0.1' ],
+68 silly audit   'whatwg-url': [ '5.0.0' ],
+68 silly audit   which: [ '2.0.2' ],
+68 silly audit   'which-boxed-primitive': [ '1.1.1' ],
+68 silly audit   'which-builtin-type': [ '1.2.1' ],
+68 silly audit   'which-collection': [ '1.0.2' ],
+68 silly audit   'which-typed-array': [ '1.1.20' ],
+68 silly audit   'word-wrap': [ '1.2.5' ],
+68 silly audit   'wrap-ansi': [ '8.1.0', '7.0.0' ],
+68 silly audit   wrappy: [ '1.0.2' ],
+68 silly audit   ws: [ '8.19.0' ],
+68 silly audit   'yocto-queue': [ '0.1.0' ],
+68 silly audit   autoprefixer: [ '10.4.27' ],
+68 silly audit   zod: [ '3.25.76' ],
+68 silly audit   browserslist: [ '4.28.1' ],
+68 silly audit   'fraction.js': [ '5.3.4' ],
+68 silly audit   'baseline-browser-mapping': [ '2.10.8' ],
+68 silly audit   'electron-to-chromium': [ '1.5.321' ],
+68 silly audit   'node-releases': [ '2.0.36' ],
+68 silly audit   'update-browserslist-db': [ '1.2.3' ],
+68 silly audit   escalade: [ '3.2.0' ]
+68 silly audit }
+69 http cache escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz 0ms (cache hit)
+70 http cache node-releases@https://registry.npmjs.org/node-releases/-/node-releases-2.0.36.tgz 0ms (cache hit)
+71 http cache update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz 0ms (cache hit)
+72 http cache fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js-5.3.4.tgz 0ms (cache hit)
+73 http cache electron-to-chromium@https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.321.tgz 0ms (cache hit)
+74 http cache baseline-browser-mapping@https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.8.tgz 0ms (cache hit)
+75 http cache zod@https://registry.npmjs.org/zod/-/zod-3.25.76.tgz 0ms (cache hit)
+76 http cache autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.27.tgz 0ms (cache hit)
+77 http cache browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz 0ms (cache hit)
+78 http cache fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz 0ms (cache hit)
+79 silly tarball no local data for escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz. Extracting by manifest.
+80 silly tarball no local data for node-releases@https://registry.npmjs.org/node-releases/-/node-releases-2.0.36.tgz. Extracting by manifest.
+81 silly tarball no local data for update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz. Extracting by manifest.
+82 silly tarball no local data for fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js-5.3.4.tgz. Extracting by manifest.
+83 silly tarball no local data for electron-to-chromium@https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.321.tgz. Extracting by manifest.
+84 silly tarball no local data for baseline-browser-mapping@https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.8.tgz. Extracting by manifest.
+85 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-3.25.76.tgz. Extracting by manifest.
+86 silly tarball no local data for autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.27.tgz. Extracting by manifest.
+87 silly tarball no local data for browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz. Extracting by manifest.
+88 silly tarball no local data for fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz. Extracting by manifest.
+89 http fetch GET 200 https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz 1428ms (cache miss)
+90 http fetch GET 200 https://registry.npmjs.org/node-releases/-/node-releases-2.0.36.tgz 1430ms (cache miss)
+91 http fetch GET 200 https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz 1430ms (cache miss)
+92 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1571ms
+93 silly audit report {
+93 silly audit report   minimatch: [
+93 silly audit report     {
+93 silly audit report       id: 1113544,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-7r86-cg39-jmmj',
+93 silly audit report       title: 'minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments',
+93 silly audit report       severity: 'high',
+93 silly audit report       vulnerable_versions: '>=9.0.0 <9.0.7',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1113546,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-23c5-xmqv-rm74',
+93 silly audit report       title: 'minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions',
+93 silly audit report       severity: 'high',
+93 silly audit report       vulnerable_versions: '<3.1.4',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1113552,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-23c5-xmqv-rm74',
+93 silly audit report       title: 'minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions',
+93 silly audit report       severity: 'high',
+93 silly audit report       vulnerable_versions: '>=9.0.0 <9.0.7',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     }
+93 silly audit report   ],
+93 silly audit report   flatted: [
+93 silly audit report     {
+93 silly audit report       id: 1114526,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-25h7-pfq9-p65f',
+93 silly audit report       title: 'flatted vulnerable to unbounded recursion DoS in parse() revive phase',
+93 silly audit report       severity: 'high',
+93 silly audit report       vulnerable_versions: '<3.4.0',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     }
+93 silly audit report   ],
+93 silly audit report   glob: [
+93 silly audit report     {
+93 silly audit report       id: 1109842,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-5j98-mcp5-4vw2',
+93 silly audit report       title: 'glob CLI: Command injection via -c/--cmd executes matches with shell:true',
+93 silly audit report       severity: 'high',
+93 silly audit report       vulnerable_versions: '>=10.2.0 <10.5.0',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     }
+93 silly audit report   ],
+93 silly audit report   next: [
+93 silly audit report     {
+93 silly audit report       id: 1101438,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-7m27-7ghc-44w9',
+93 silly audit report       title: 'Next.js Allows a Denial of Service (DoS) with Server Actions',
+93 silly audit report       severity: 'moderate',
+93 silly audit report       vulnerable_versions: '>=14.0.0 <14.2.21',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1105461,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-3h52-269p-cp9r',
+93 silly audit report       title: 'Information exposure in Next.js dev server due to lack of origin verification',
+93 silly audit report       severity: 'low',
+93 silly audit report       vulnerable_versions: '>=13.0 <14.2.30',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1111391,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-mwv6-3258-q52c',
+93 silly audit report       title: 'Next Vulnerable to Denial of Service with Server Components',
+93 silly audit report       severity: 'high',
+93 silly audit report       vulnerable_versions: '>=13.3.0 <14.2.34',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1107226,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-g5qg-72qw-gw5v',
+93 silly audit report       title: 'Next.js Affected by Cache Key Confusion for Image Optimization API Routes',
+93 silly audit report       severity: 'moderate',
+93 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.31',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1107512,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-4342-x723-ch2f',
+93 silly audit report       title: 'Next.js Improper Middleware Redirect Handling Leads to SSRF',
+93 silly audit report       severity: 'moderate',
+93 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.32',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1107513,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-xv57-4mr9-wg8v',
+93 silly audit report       title: 'Next.js Content Injection Vulnerability for Image Optimization',
+93 silly audit report       severity: 'moderate',
+93 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.31',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1112182,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-5j59-xgg2-r9c4',
+93 silly audit report       title: 'Next has a Denial of Service with Server Components - Incomplete Fix Follow-Up',
+93 silly audit report       severity: 'high',
+93 silly audit report       vulnerable_versions: '>=13.3.1-canary.0 <14.2.35',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1108291,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-qpjv-v59x-3qc4',
+93 silly audit report       title: 'Next.js Race Condition to Cache Poisoning',
+93 silly audit report       severity: 'low',
+93 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.24',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1112593,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-9g9p-9gw9-jx7f',
+93 silly audit report       title: 'Next.js self-hosted applications vulnerable to DoS via Image Optimizer remotePatterns configuration',
+93 silly audit report       severity: 'moderate',
+93 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.10',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1112653,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-h25m-26qc-wcjf',
+93 silly audit report       title: 'Next.js HTTP request deserialization can lead to DoS when using insecure React Server Components',
+93 silly audit report       severity: 'high',
+93 silly audit report       vulnerable_versions: '>=13.0.0 <15.0.8',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1113689,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-f82v-jwr5-mffw',
+93 silly audit report       title: 'Authorization Bypass in Next.js Middleware',
+93 silly audit report       severity: 'critical',
+93 silly audit report       vulnerable_versions: '>=14.0.0 <14.2.25',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1114751,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-ggv3-7p47-pfv8',
+93 silly audit report       title: 'Next.js: HTTP request smuggling in rewrites',
+93 silly audit report       severity: 'moderate',
+93 silly audit report       vulnerable_versions: '>=9.5.0 <15.5.13',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     },
+93 silly audit report     {
+93 silly audit report       id: 1114753,
+93 silly audit report       url: 'https://github.com/advisories/GHSA-3x4c-7xq6-9pq8',
+93 silly audit report       title: 'Next.js: Unbounded next/image disk cache growth can exhaust storage',
+93 silly audit report       severity: 'moderate',
+93 silly audit report       vulnerable_versions: '>=10.0.0 <16.1.7',
+93 silly audit report       cwe: [Array],
+93 silly audit report       cvss: [Object]
+93 silly audit report     }
+93 silly audit report   ]
+93 silly audit report }
+94 silly packumentCache corgi:https://registry.npmjs.org/minimatch cache-miss
+95 silly packumentCache corgi:https://registry.npmjs.org/flatted cache-miss
+96 silly packumentCache corgi:https://registry.npmjs.org/glob cache-miss
+97 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+98 http fetch GET 200 https://registry.npmjs.org/flatted 1332ms (cache miss)
+99 silly packumentCache corgi:https://registry.npmjs.org/flatted set size:undefined disposed:false
+100 http fetch GET 200 https://registry.npmjs.org/glob 1348ms (cache miss)
+101 silly packumentCache corgi:https://registry.npmjs.org/glob set size:undefined disposed:false
+102 http fetch GET 200 https://registry.npmjs.org/minimatch 1385ms (cache miss)
+103 silly packumentCache corgi:https://registry.npmjs.org/minimatch set size:undefined disposed:false
+104 http fetch GET 200 https://registry.npmjs.org/fraction.js/-/fraction.js-5.3.4.tgz 3817ms (cache miss)
+105 http fetch GET 200 https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz 3882ms (cache miss)
+106 http fetch GET 200 https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.321.tgz 3916ms (cache miss)
+107 http fetch GET 200 https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.8.tgz 3924ms (cache miss)
+108 http fetch GET 200 https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.27.tgz 3930ms (cache miss)
+109 http fetch GET 200 https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz 3948ms (cache miss)
+110 http fetch GET 200 https://registry.npmjs.org/zod/-/zod-3.25.76.tgz 4945ms (cache miss)
+111 http fetch GET 200 https://registry.npmjs.org/next 6244ms (cache miss)
+112 silly packumentCache corgi:https://registry.npmjs.org/next set size:undefined disposed:false
+113 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2ftypescript-estree cache-miss
+114 http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2ftypescript-estree 4301ms (cache miss)
+115 silly packumentCache corgi:https://registry.npmjs.org/@typescript-eslint%2ftypescript-estree set size:undefined disposed:false
+116 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2feslintrc cache-miss
+117 silly packumentCache corgi:https://registry.npmjs.org/@humanwhocodes%2fconfig-array cache-miss
+118 silly packumentCache corgi:https://registry.npmjs.org/eslint cache-miss
+119 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-import cache-miss
+120 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-jsx-a11y cache-miss
+121 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-react cache-miss
+122 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-jsx-a11y 1066ms (cache miss)
+123 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-jsx-a11y set size:undefined disposed:false
+124 http fetch GET 200 https://registry.npmjs.org/@eslint%2feslintrc 1106ms (cache miss)
+125 silly packumentCache corgi:https://registry.npmjs.org/@eslint%2feslintrc set size:undefined disposed:false
+126 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-import 1115ms (cache miss)
+127 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-import set size:undefined disposed:false
+128 http fetch GET 200 https://registry.npmjs.org/@humanwhocodes%2fconfig-array 1152ms (cache miss)
+129 silly packumentCache corgi:https://registry.npmjs.org/@humanwhocodes%2fconfig-array set size:undefined disposed:false
+130 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-react 1213ms (cache miss)
+131 silly packumentCache corgi:https://registry.npmjs.org/eslint-plugin-react set size:undefined disposed:false
+132 http fetch GET 200 https://registry.npmjs.org/eslint 1450ms (cache miss)
+133 silly packumentCache corgi:https://registry.npmjs.org/eslint set size:undefined disposed:false
+134 silly packumentCache corgi:https://registry.npmjs.org/flat-cache cache-miss
+135 http fetch GET 200 https://registry.npmjs.org/flat-cache 1029ms (cache miss)
+136 silly packumentCache corgi:https://registry.npmjs.org/flat-cache set size:undefined disposed:false
+137 silly packumentCache corgi:https://registry.npmjs.org/@next%2feslint-plugin-next cache-miss
+138 http fetch GET 200 https://registry.npmjs.org/@next%2feslint-plugin-next 2488ms (cache miss)
+139 silly packumentCache corgi:https://registry.npmjs.org/@next%2feslint-plugin-next set size:undefined disposed:false
+140 silly packumentCache corgi:https://registry.npmjs.org/eslint-config-next cache-miss
+141 http fetch GET 200 https://registry.npmjs.org/eslint-config-next 1837ms (cache miss)
+142 silly packumentCache corgi:https://registry.npmjs.org/eslint-config-next set size:undefined disposed:false
+143 silly ADD node_modules/escalade
+144 silly ADD node_modules/update-browserslist-db
+145 silly ADD node_modules/node-releases
+146 silly ADD node_modules/electron-to-chromium
+147 silly ADD node_modules/baseline-browser-mapping
+148 silly ADD node_modules/fraction.js
+149 silly ADD node_modules/browserslist
+150 silly ADD node_modules/zod
+151 silly ADD node_modules/autoprefixer
+152 silly ADD node_modules/fsevents
+153 verbose cwd /Users/courtney/collective-content-engine
+154 verbose os Darwin 25.0.0
+155 verbose node v25.6.1
+156 verbose npm  v11.9.0
+157 verbose exit 0
+158 info ok
